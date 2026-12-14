@@ -1,0 +1,59 @@
+backend:
+  name: github
+  repo: MariaSambe/scrdamaia-site
+  branch: main
+  base_url: https://scrdamaia.pages.dev
+  auth_endpoint: api/auth
+media_folder: public/uploads
+public_folder: /uploads
+locale: pt
+collections:
+  - name: site
+    label: Conteúdo do site
+    files:
+      - name: content
+        label: Textos, notícias, calendário e fotografias
+        file: public/content.json
+        fields:
+          - label: Site
+            name: site
+            widget: object
+            fields:
+              - {label: Aviso no topo, name: announcement, widget: string}
+              - {label: Título principal, name: heroTitle, widget: text}
+              - {label: Subtítulo principal, name: heroSubtitle, widget: text}
+              - {label: Fotografia principal, name: heroImage, widget: image}
+              - {label: Título O clube, name: aboutTitle, widget: string}
+              - {label: Texto O clube, name: aboutText, widget: text}
+              - {label: Dias de treino, name: trainingDays, widget: string}
+              - {label: Horário, name: trainingTime, widget: string}
+              - {label: Nota dos treinos, name: trainingNote, widget: text}
+              - {label: WhatsApp inscrições, name: whatsapp, widget: string}
+              - {label: Email, name: email, widget: string}
+              - {label: Instagram, name: instagram, widget: string}
+              - {label: Morada, name: address, widget: string}
+          - label: Notícias
+            name: news
+            widget: list
+            fields:
+              - {label: ID, name: id, widget: string}
+              - {label: Data, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false}
+              - {label: Título, name: title, widget: string}
+              - {label: Texto, name: text, widget: text}
+              - {label: Fotografia, name: image, widget: image, required: false}
+          - label: Calendário
+            name: calendar
+            widget: list
+            fields:
+              - {label: ID, name: id, widget: string}
+              - {label: Data, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false}
+              - {label: Prova, name: name, widget: string}
+              - {label: Local / torneio, name: place, widget: string}
+              - {label: Estado, name: status, widget: select, options: [Próxima, Agendada, Realizada]}
+          - label: Galeria
+            name: gallery
+            widget: list
+            fields:
+              - {label: ID, name: id, widget: string}
+              - {label: Fotografia, name: image, widget: image}
+              - {label: Legenda, name: caption, widget: string}
