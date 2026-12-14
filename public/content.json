@@ -1,0 +1,134 @@
+{
+  "calendar": [
+    {
+      "date": "2026-12-13",
+      "id": "c1",
+      "name": "Cruz Quebrada",
+      "place": "Troféu CM Oeiras",
+      "status": "Realizada"
+    },
+    {
+      "date": "2027-01-17",
+      "id": "c2",
+      "name": "Valejas",
+      "place": "Troféu CM Oeiras",
+      "status": "Próxima"
+    },
+    {
+      "date": "2027-01-31",
+      "id": "c3",
+      "name": "Ribeira da Lage",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-02-14",
+      "id": "c4",
+      "name": "Leião",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-03-14",
+      "id": "c5",
+      "name": "Queluz de Baixo",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-04-04",
+      "id": "c6",
+      "name": "Leceia",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-04-18",
+      "id": "c7",
+      "name": "Caxias",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-05-02",
+      "id": "c8",
+      "name": "Outurela",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-05-23",
+      "id": "c9",
+      "name": "Linda-a-Pastora",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    },
+    {
+      "date": "2027-06-06",
+      "id": "c10",
+      "name": "Jamor",
+      "place": "Troféu CM Oeiras",
+      "status": "Agendada"
+    }
+  ],
+  "gallery": [
+    {
+      "caption": "Grande Prémio Adélia Marques",
+      "id": "g1",
+      "image": "assets/adelia-partida.webp"
+    },
+    {
+      "caption": "Equipa em prova",
+      "id": "g2",
+      "image": "assets/legua-grupo.webp"
+    },
+    {
+      "caption": "Cartaz do Grande Prémio Adélia Marques",
+      "id": "g3",
+      "image": "assets/cartaz-adelia-marques.webp"
+    },
+    {
+      "caption": "Légua da Amadora",
+      "id": "g4",
+      "image": "assets/cartaz-legua-amadora.webp"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-13",
+      "id": "cruz-quebrada-2026",
+      "image": "assets/legua-grupo.webp",
+      "text": "Lorena Clode foi 9.ª, Marcos Tavares 10.º, Márcio Tavares 12.º e Kayden Moniz 20.º no Troféu CM Oeiras. Inês Clode também representou o clube. Obrigado à Junta de Freguesia de Águas Livres pelo transporte, viatura e condutor.",
+      "title": "Cruz Quebrada: cinco atletas, uma camisola"
+    },
+    {
+      "date": "2026-11-24",
+      "id": "gala-2026",
+      "image": "assets/gala-jose-marques.webp",
+      "text": "Na Gala do Desporto da Amadora 2026, o Sr. José Marques recebeu o Troféu Reconhecimento Municipal pelo percurso e trabalho dedicado ao desporto e aos jovens.",
+      "title": "Reconhecimento ao Sr. José Marques"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "legua-2026",
+      "image": "assets/cartaz-legua-amadora.webp",
+      "text": "O clube esteve em prova no Parque Central da Amadora, no Torneio Cidade da Amadora.",
+      "title": "Légua da Amadora"
+    }
+  ],
+  "site": {
+    "aboutText": "O Sporting Clube da Reboleira e Damaia nasceu a 18 de maio de 1981 para levar o desporto — e sobretudo o atletismo — a quem vive aqui. Temos escalões de formação, seniores, veteranos e desporto adaptado. Participamos no Torneio Cidade da Amadora, entre outros torneios. Mais do que resultados, queremos ajudar os jovens a crescer, ganhar disciplina e sentirem-se incluídos.",
+    "aboutTitle": "Uma casa. Uma camisola. Uma comunidade.",
+    "address": "Praceta Mário de Azevedo Gomes, n.º 2A, 2720-368 Amadora",
+    "announcement": "Inscrições abertas · Treinos gratuitos · Segundas, quartas e sextas às 19h30",
+    "email": "sportingcrd@hotmail.com",
+    "heroImage": "assets/legua-grupo.webp",
+    "heroSubtitle": "Atletismo na Reboleira e na Damaia, desde 18 de maio de 1981.",
+    "heroTitle": "CORRE\nCRESCE\nREPRESENTA",
+    "instagram": "https://www.instagram.com/scrdamaia/",
+    "trainingDays": "Segundas, quartas e sextas",
+    "trainingNote": "À sexta, velocidade na Reboleira / Pista do Monte da Galega, conforme indicação da equipa técnica.",
+    "trainingTime": "19h30–20h30",
+    "whatsapp": "351914423035"
+  }
+}
